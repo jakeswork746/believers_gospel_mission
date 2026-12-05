@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import AOS from "aos";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -7,8 +8,11 @@ const ScrollToTop = () => {
   useEffect(() => {
     window.scrollTo({
       top: 0,
-      behavior: "smooth", // adds smooth scrolling
+      behavior: "smooth",
     });
+
+    const refreshTimer = window.setTimeout(() => AOS.refreshHard(), 250);
+    return () => window.clearTimeout(refreshTimer);
   }, [pathname]);
 
   return null;

@@ -17,10 +17,11 @@ const Footer: React.FC = () => {
     { id: 3, text: "Ministries", to: "/ministry" },
     { id: 4, text: "Sermons", to: "/sermons" },
     { id: 5, text: "Events", to: "/events" },
-    { id: 6, text: "Branches", to: "/branches" },
-    { id: 7, text: "Article Of Faith", to: "/aof" },
-    { id: 8, text: "Leadership", to: "/leadership" },
-    { id: 9, text: "Contact", to: "/contact" },
+    { id: 6, text: "Gallery", to: "/gallery" },
+    { id: 7, text: "Branches", to: "/branches" },
+    { id: 8, text: "Article Of Faith", to: "/aof" },
+    { id: 9, text: "Leadership", to: "/leadership" },
+    { id: 10, text: "Contact", to: "/contact" },
   ];
 
   return (
@@ -42,7 +43,7 @@ const Footer: React.FC = () => {
         <div>
           <h3 className="font-bold mb-4 text-lg text-[#e41e26]">Quick Links</h3>
           <ul className="space-y-2 text-gray-300 text-sm">
-            {navLinks.slice(0, 5).map((link) => (
+            {navLinks.slice(0, 6).map((link) => (
               <li key={link.id}>
                 <NavLink
                   to={link.to}

@@ -13,12 +13,16 @@ import { Contact } from './pages/Contact/Contact'
 import { Sermon } from './pages/Sermon/Sermon'
 import { Event } from './pages/Event/Event'
 import { Branches } from './pages/Branches/Branches'
+import { Gallery } from './pages/Gallery/Gallery'
+import { GalleryAlbum } from './pages/Gallery/GalleryAlbum'
 import ScrollToTop from "./components/ScrollToTop";
+import AOSInit from "./components/AOSInit";
 
 
 export const RoutesPages :React.FC = () => {
   return (
     <Router>
+        <AOSInit />
         <ScrollToTop />
           <Header />
         <Routes>
@@ -33,6 +37,8 @@ export const RoutesPages :React.FC = () => {
             <Route path='/sermons' element={<Sermon  />} /> 
             <Route path='/events' element={<Event  />} /> 
             <Route path='/branches' element={<Branches  />} /> 
+            <Route path='/gallery' element={<Gallery  />} /> 
+            <Route path='/gallery/:slug' element={<GalleryAlbum  />} /> 
           </Routes>
           <Footer />
     </Router>

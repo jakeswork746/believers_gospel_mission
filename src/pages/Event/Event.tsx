@@ -6,10 +6,19 @@ import event2 from "../../assets/upcoming-event.jpg";
 import event3 from "../../assets/upcoming-event.jpg";
 import event4 from "../../assets/upcoming-event.jpg";
 
-export const Event: React.FC = () => {
-  const [selectedEvent, setSelectedEvent] = useState<any>(null);
+interface ChurchEvent {
+  id: number;
+  title: string;
+  date: string;
+  location: string;
+  description: string;
+  img: string;
+}
 
-  const events = [
+export const Event: React.FC = () => {
+  const [selectedEvent, setSelectedEvent] = useState<ChurchEvent | null>(null);
+
+  const events: ChurchEvent[] = [
     {
       id: 1,
       title: "GILGAL 2025",

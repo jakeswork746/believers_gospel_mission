@@ -2,55 +2,30 @@
 /* Do not edit manually. */
 
 import media0 from "../assets/gallery/GILGAL2026 CONVENTION/COVER-PHOTO.jpeg";
-import media1 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1448.jpeg";
-import media2 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1450.jpeg";
-import media3 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1452.jpeg";
-import media4 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1453.jpeg";
-import media5 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1454.jpeg";
-import media6 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1456.jpeg";
-import media7 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1459.jpeg";
-import media8 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1461.jpeg";
-import media9 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1463.jpeg";
-import media10 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1466.jpeg";
-import media11 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1468.jpeg";
-import media12 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1470.jpeg";
-import media13 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1473.jpeg";
-import media14 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1474.jpeg";
-import media15 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1475.jpeg";
-import media16 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1476.jpeg";
-import media17 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1479.jpeg";
-import media18 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1484.jpeg";
-import media19 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1485.jpeg";
-import media20 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1487.jpeg";
-import media21 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1489.jpeg";
-import media22 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1493.jpeg";
-import media23 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1498.jpeg";
-import media24 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1501.jpeg";
-import media25 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1502.jpeg";
-import media26 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1504.jpeg";
-import media27 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1506.jpeg";
-import media28 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1507.jpeg";
-import media29 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1510.jpeg";
-import media30 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1511.jpeg";
-import media31 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1512.jpeg";
-import media32 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1514.jpeg";
-import media33 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1522.jpeg";
-import media34 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1527.jpeg";
-import media35 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1528.jpeg";
-import media36 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1530.jpeg";
-import media37 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1534.jpeg";
-import media38 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1535.jpeg";
-import media39 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1538.jpeg";
-import media40 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1541.jpeg";
-import media41 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1542.jpeg";
-import media42 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1544.jpeg";
-import media43 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1545.jpeg";
-import media44 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1548.jpeg";
-import media45 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1550.jpeg";
-import media46 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1551.jpeg";
-import media47 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1555.jpeg";
-import media48 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1562.jpeg";
-import media49 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1565.jpeg";
+import media1 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1450.jpeg";
+import media2 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1454.jpeg";
+import media3 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1470.jpeg";
+import media4 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1474.jpeg";
+import media5 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1476.jpeg";
+import media6 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1479.jpeg";
+import media7 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1484.jpeg";
+import media8 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1485.jpeg";
+import media9 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1487.jpeg";
+import media10 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1489.jpeg";
+import media11 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1493.jpeg";
+import media12 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1511.jpeg";
+import media13 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1528.jpeg";
+import media14 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1534.jpeg";
+import media15 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1544.jpeg";
+import media16 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1548.jpeg";
+import media17 from "../assets/gallery/GILGAL2026 CONVENTION/IMG_1555.jpeg";
+import media18 from "../assets/gallery/GILGAL2026 CONVENTION/photo_1_2026-12-05_14-40-52.jpg";
+import media19 from "../assets/gallery/GILGAL2026 CONVENTION/photo_2_2026-12-05_14-40-52.jpg";
+import media20 from "../assets/gallery/GILGAL2026 CONVENTION/photo_3_2026-12-05_14-40-52.jpg";
+import media21 from "../assets/gallery/GILGAL2026 CONVENTION/photo_4_2026-12-05_14-40-52.jpg";
+import media22 from "../assets/gallery/GILGAL2026 CONVENTION/photo_5_2026-12-05_14-40-52.jpg";
+import media23 from "../assets/gallery/GILGAL2026 CONVENTION/photo_6_2026-12-05_14-40-52.jpg";
+import media24 from "../assets/gallery/GILGAL2026 CONVENTION/photo_7_2026-12-05_14-40-52.jpg";
 
 export const galleryAlbumTitles: Record<string, string> = {
   "gilgal2026-convention": "GILGAL2026 CONVENTION",
@@ -61,7 +36,7 @@ export const galleryCovers: Record<string, string> = {
 };
 
 export const galleryMedia: Record<string, string[]> = {
-  "gilgal2026-convention": [media1, media2, media3, media4, media5, media6, media7, media8, media9, media10, media11, media12, media13, media14, media15, media16, media17, media18, media19, media20, media21, media22, media23, media24, media25, media26, media27, media28, media29, media30, media31, media32, media33, media34, media35, media36, media37, media38, media39, media40, media41, media42, media43, media44, media45, media46, media47, media48, media49],
+  "gilgal2026-convention": [media1, media2, media3, media4, media5, media6, media7, media8, media9, media10, media11, media12, media13, media14, media15, media16, media17, media18, media19, media20, media21, media22, media23, media24],
 };
 
 export const galleryVideos: Record<string, string[]> = {

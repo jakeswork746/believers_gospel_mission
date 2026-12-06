@@ -24,7 +24,7 @@ const OUT_FILE = join(ROOT, "src", "generated", "gallery-media.ts");
 
 const IMAGE_EXT = /\.(jpe?g|png|webp|avif|gif)$/i;
 const VIDEO_EXT = /\.(mp4|webm|mov|m4v)$/i;
-const COVER_PATTERN = /^cover([-_ ]|$)/i;
+const COVER_PATTERN = /^cover([-_. ]|$)/i;
 
 const slugify = (value) =>
   value

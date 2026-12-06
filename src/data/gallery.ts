@@ -20,6 +20,10 @@ const albumOverrides: Record<string, GalleryAlbumOverrides> = {
     description:
       "Highlights from Day 4 of the GILGAL2026 Convention — moments of worship, the Word, and fellowship captured on the final day of the gathering.",
   },
+  "gilgal2026-convention-sunday-service-day-5": {
+    description:
+      "Moments from the Sunday Service of the GILGAL2026 Convention — a day of worship, thanksgiving, and the Word as the convention drew to a close.",
+  },
 };
 
 const buildImageMedia = (title: string, images: string[]): GalleryMedia[] =>

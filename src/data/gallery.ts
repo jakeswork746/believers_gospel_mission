@@ -16,6 +16,10 @@ const albumOverrides: Record<string, GalleryAlbumOverrides> = {
     description:
       "GILGAL2026 is the annual Believers Gospel Mission convention — a powerful gathering of worship, the Word, and divine impartation. Relive the moments that marked this year's convention.",
   },
+  "gilgal2026-convention-day-4": {
+    description:
+      "Highlights from Day 4 of the GILGAL2026 Convention — moments of worship, the Word, and fellowship captured on the final day of the gathering.",
+  },
 };
 
 const buildImageMedia = (title: string, images: string[]): GalleryMedia[] =>

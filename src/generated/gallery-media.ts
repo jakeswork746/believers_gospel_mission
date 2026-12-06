@@ -26,9 +26,35 @@ import media21 from "../assets/gallery/GILGAL2026 CONVENTION/photo_4_2026-12-05_
 import media22 from "../assets/gallery/GILGAL2026 CONVENTION/photo_5_2026-12-05_14-40-52.jpg";
 import media23 from "../assets/gallery/GILGAL2026 CONVENTION/photo_6_2026-12-05_14-40-52.jpg";
 import media24 from "../assets/gallery/GILGAL2026 CONVENTION/photo_7_2026-12-05_14-40-52.jpg";
+import media25 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_1_2026-12-06_11-21-32.jpg";
+import media26 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_10_2026-12-06_11-21-32.jpg";
+import media27 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_11_2026-12-06_11-21-32.jpg";
+import media28 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_12_2026-12-06_11-21-32.jpg";
+import media29 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_13_2026-12-06_11-21-32.jpg";
+import media30 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_14_2026-12-06_11-21-32.jpg";
+import media31 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_15_2026-12-06_11-21-32.jpg";
+import media32 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_16_2026-12-06_11-21-32.jpg";
+import media33 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_17_2026-12-06_11-21-32.jpg";
+import media34 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_18_2026-12-06_11-21-32.jpg";
+import media35 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_19_2026-12-06_11-21-32.jpg";
+import media36 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_2_2026-12-06_11-21-32.jpg";
+import media37 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_20_2026-12-06_11-21-32.jpg";
+import media38 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_21_2026-12-06_11-21-32.jpg";
+import media39 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_22_2026-12-06_11-21-32.jpg";
+import media40 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_23_2026-12-06_11-21-32.jpg";
+import media41 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_24_2026-12-06_11-21-32.jpg";
+import media42 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_25_2026-12-06_11-21-32.jpg";
+import media43 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_3_2026-12-06_11-21-32.jpg";
+import media44 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_4_2026-12-06_11-21-32.jpg";
+import media45 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_5_2026-12-06_11-21-32.jpg";
+import media46 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_6_2026-12-06_11-21-32.jpg";
+import media47 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_7_2026-12-06_11-21-32.jpg";
+import media48 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_8_2026-12-06_11-21-32.jpg";
+import media49 from "../assets/gallery/GILGAL2026 CONVENTION- DAY 4/photo_9_2026-12-06_11-21-32.jpg";
 
 export const galleryAlbumTitles: Record<string, string> = {
   "gilgal2026-convention": "GILGAL2026 CONVENTION",
+  "gilgal2026-convention-day-4": "GILGAL2026 CONVENTION- DAY 4",
 };
 
 export const galleryCovers: Record<string, string> = {
@@ -37,6 +63,7 @@ export const galleryCovers: Record<string, string> = {
 
 export const galleryMedia: Record<string, string[]> = {
   "gilgal2026-convention": [media1, media2, media3, media4, media5, media6, media7, media8, media9, media10, media11, media12, media13, media14, media15, media16, media17, media18, media19, media20, media21, media22, media23, media24],
+  "gilgal2026-convention-day-4": [media25, media26, media27, media28, media29, media30, media31, media32, media33, media34, media35, media36, media37, media38, media39, media40, media41, media42, media43, media44, media45, media46, media47, media48, media49],
 };
 
 export const galleryVideos: Record<string, string[]> = {
